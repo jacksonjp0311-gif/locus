@@ -10,3 +10,4 @@
 {"ts": "2026-11-29T07:35:45Z", "source": "locus", "kind": "swarm_measure", "proposals": 16, "unique_orders": 4, "runs": 16, "transfers": 1, "zero_pairs": 14, "note": "Descriptive only. No keep change."}
 {"ts": "2026-11-29T20:37:15Z", "source": "locus", "kind": "swarm_measure", "proposals": 16, "unique_orders": 2, "runs": 16, "transfers": 1, "zero_pairs": 14, "note": "Descriptive only. No keep change."}
 {"ts": "2026-11-30T08:33:37Z", "source": "locus", "kind": "swarm_measure", "proposals": 16, "unique_orders": 1, "runs": 16, "transfers": 1, "zero_pairs": 14, "note": "Descriptive only. No keep change."}
+{"ts": "2026-12-01T02:20:58Z", "source": "locus", "kind": "swarm_measure", "proposals": 16, "unique_orders": 0, "runs": 16, "transfers": 1, "zero_pairs": 14, "note": "Descriptive only. No keep change."}
